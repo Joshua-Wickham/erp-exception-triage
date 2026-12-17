@@ -1,0 +1,101 @@
+error_id,created_at,resolved_at,transaction_type,item_number,error_message
+E0100,2026-12-07 06:35,2026-12-07 07:35,PO Receipt,MAT-10117,Lot number L246499 not found for item MAT-10012
+E0021,2026-12-07 06:50,2026-12-07 08:50,Sales Order Pick,MAT-10025,Insufficient on-hand quantity for item MAT-10045 in subinventory STORES
+E0047,2026-12-07 07:16,2026-12-07 07:46,Sales Order Pick,MAT-10076,Insufficient on-hand quantity for item MAT-10051 in subinventory STORES
+E0044,2026-12-07 07:40,2026-12-07 09:40,PO Receipt,MAT-10008,Unit of measure conversion not defined between LB and KG for item MAT-10086
+E0080,2026-12-07 08:21,2026-12-07 09:21,Miscellaneous Issue,MAT-10120,Pending transaction stuck in interface with error: invalid account
+E0022,2026-12-07 09:30,2026-12-07 10:30,PO Receipt,MAT-10062,Lot number L249998 not found for item MAT-10108
+E0084,2026-12-07 10:12,2026-12-07 10:42,Ship Confirm,MAT-10044,Ship confirm failed: delivery 885488 not staged for all lines
+E0098,2026-12-07 10:47,2026-12-07 13:47,Sales Order Pick,MAT-10003,Insufficient on-hand quantity for item MAT-10083 in subinventory STORES
+E0036,2026-12-07 12:21,2026-12-08 14:21,Ship Confirm,MAT-10066,Ship confirm failed: delivery 883744 not staged for all lines
+E0002,2026-12-07 12:26,2026-12-07 12:56,PO Receipt,MAT-10071,Lot number L246955 not found for item MAT-10008
+E0075,2026-12-07 12:45,,Subinventory Transfer,MAT-10025,Locator A-09-1 is disabled for transactions
+E0051,2026-12-07 12:53,2026-12-08 08:53,Sales Order Pick,MAT-10081,Insufficient on-hand quantity for item MAT-10081 in subinventory STORES
+E0099,2026-12-07 12:57,2026-12-07 13:57,PO Receipt,MAT-10106,Lot number L241482 not found for item MAT-10052
+E0055,2026-12-07 13:17,2026-12-07 13:47,PO Receipt,MAT-10087,Lot number L248021 not found for item MAT-10038
+E0031,2026-12-07 13:20,2026-12-08 15:20,Cycle Count Adjustment,MAT-10026,Inventory period OCT-26 is closed
+E0030,2026-12-07 14:03,2026-12-07 15:03,Subinventory Transfer,MAT-10006,Locator E-01-1 is disabled for transactions
+E0056,2026-12-07 14:12,2026-12-07 16:12,Ship Confirm,MAT-10120,Ship confirm failed: delivery 884744 not staged for all lines
+E0026,2026-12-07 14:47,2026-12-07 15:47,PO Receipt,MAT-10112,Unit of measure conversion not defined between LB and KG for item MAT-10106
+E0079,2026-12-07 15:09,,PO Receipt,MAT-10008,Lot number L243016 not found for item MAT-10051
+E0078,2026-12-07 15:31,2026-12-07 16:31,Cycle Count Adjustment,MAT-10063,Inventory period OCT-26 is closed
+E0003,2026-12-07 15:37,,PO Receipt,MAT-10029,Material status QC-HOLD does not allow this transaction for lot L240763
+E0054,2026-12-07 15:40,,Sales Order Pick,MAT-10019,Insufficient on-hand quantity for item MAT-10033 in subinventory STORES
+E0023,2026-12-07 16:07,2026-12-07 22:07,Sales Order Pick,MAT-10097,Insufficient on-hand quantity for item MAT-10062 in subinventory STORES
+E0009,2026-12-07 17:44,2026-12-07 19:44,PO Receipt,MAT-10088,Material status QC-HOLD does not allow this transaction for lot L247301
+E0019,2026-12-07 17:54,2026-12-07 19:54,Sales Order Pick,MAT-10117,Insufficient on-hand quantity for item MAT-10046 in subinventory STORES
+E0068,2026-12-07 17:55,2026-12-07 23:55,Subinventory Transfer,MAT-10096,Locator C-11-1 is disabled for transactions
+E0066,2026-12-08 07:13,2026-12-09 09:13,PO Receipt,MAT-10064,Lot number L249017 not found for item MAT-10029
+E0006,2026-12-08 07:36,2026-12-08 09:36,PO Receipt,MAT-10113,Unit of measure conversion not defined between LB and KG for item MAT-10094
+E0029,2026-12-08 08:09,2026-12-09 04:09,Subinventory Transfer,MAT-10016,Locator F-17-1 is disabled for transactions
+E0088,2026-12-08 09:26,2026-12-08 09:56,Sales Order Pick,MAT-10062,Insufficient on-hand quantity for item MAT-10070 in subinventory STORES
+E0037,2026-12-08 10:48,2026-12-08 11:48,Sales Order Pick,MAT-10109,Insufficient on-hand quantity for item MAT-10052 in subinventory STORES
+E0034,2026-12-08 10:56,2026-12-08 11:56,PO Receipt,MAT-10029,Material status QC-HOLD does not allow this transaction for lot L241542
+E0083,2026-12-08 11:23,,PO Receipt,MAT-10053,Serial number SN136547 already exists
+E0082,2026-12-08 12:22,2026-12-08 14:22,Subinventory Transfer,MAT-10056,Locator B-12-1 is disabled for transactions
+E0013,2026-12-08 12:34,2026-12-08 15:34,Sales Order Pick,MAT-10041,Insufficient on-hand quantity for item MAT-10089 in subinventory STORES
+E0001,2026-12-08 12:41,,Sales Order Pick,MAT-10069,Insufficient on-hand quantity for item MAT-10047 in subinventory STORES
+E0015,2026-12-08 13:10,2026-12-08 13:40,PO Receipt,MAT-10007,Lot number L241677 not found for item MAT-10001
+E0091,2026-12-08 13:15,2026-12-08 14:15,Miscellaneous Issue,MAT-10020,Pending transaction stuck in interface with error: invalid account
+E0094,2026-12-08 13:38,2026-12-08 15:38,Sales Order Pick,MAT-10086,Insufficient on-hand quantity for item MAT-10014 in subinventory STORES
+E0018,2026-12-08 14:01,2026-12-08 15:01,PO Receipt,MAT-10068,Unit of measure conversion not defined between LB and KG for item MAT-10019
+E0092,2026-12-08 14:33,2026-12-08 15:33,Sales Order Pick,MAT-10013,Insufficient on-hand quantity for item MAT-10005 in subinventory STORES
+E0074,2026-12-08 15:00,2026-12-08 15:15,Sales Order Pick,MAT-10059,Insufficient on-hand quantity for item MAT-10041 in subinventory STORES
+E0087,2026-12-08 15:15,2026-12-08 18:15,PO Receipt,MAT-10059,Material status QC-HOLD does not allow this transaction for lot L245928
+E0027,2026-12-08 15:20,2026-12-08 17:20,Sales Order Pick,MAT-10107,Insufficient on-hand quantity for item MAT-10008 in subinventory STORES
+E0020,2026-12-08 15:51,2026-12-08 16:51,Ship Confirm,MAT-10105,Ship confirm failed: delivery 883714 not staged for all lines
+E0025,2026-12-08 15:52,2026-12-09 11:52,PO Receipt,MAT-10045,Unit of measure conversion not defined between LB and KG for item MAT-10071
+E0032,2026-12-08 17:33,2026-12-08 19:33,Ship Confirm,MAT-10115,Ship confirm failed: delivery 887332 not staged for all lines
+E0090,2026-12-08 17:34,2026-12-08 18:04,PO Receipt,MAT-10038,Material status QC-HOLD does not allow this transaction for lot L244813
+E0053,2026-12-08 17:48,2026-12-08 18:48,PO Receipt,MAT-10084,Unit of measure conversion not defined between LB and KG for item MAT-10064
+E0045,2026-12-09 06:29,2026-12-09 07:29,Subinventory Transfer,MAT-10058,Locator C-18-1 is disabled for transactions
+E0038,2026-12-09 07:17,2026-12-09 07:32,Subinventory Transfer,MAT-10024,Locator C-01-1 is disabled for transactions
+E0039,2026-12-09 07:38,,PO Receipt,MAT-10111,Lot number L241993 not found for item MAT-10059
+E0033,2026-12-09 07:42,2026-12-09 08:42,Sales Order Pick,MAT-10028,Insufficient on-hand quantity for item MAT-10101 in subinventory STORES
+E0058,2026-12-09 08:38,2026-12-10 10:38,Subinventory Transfer,MAT-10015,Locator D-13-1 is disabled for transactions
+E0010,2026-12-09 08:39,2026-12-09 09:09,PO Receipt,MAT-10028,Serial number SN620625 already exists
+E0096,2026-12-09 08:39,,Ship Confirm,MAT-10005,Ship confirm failed: delivery 887921 not staged for all lines
+E0046,2026-12-09 09:22,,Sales Order Pick,MAT-10049,Insufficient on-hand quantity for item MAT-10061 in subinventory STORES
+E0076,2026-12-09 09:31,2026-12-09 09:46,PO Receipt,MAT-10092,Material status QC-HOLD does not allow this transaction for lot L246890
+E0085,2026-12-09 10:19,2026-12-09 10:34,Miscellaneous Issue,MAT-10077,Pending transaction stuck in interface with error: invalid account
+E0095,2026-12-09 11:09,2026-12-09 11:24,PO Receipt,MAT-10033,Lot number L240626 not found for item MAT-10077
+E0081,2026-12-09 11:28,2026-12-09 12:28,Miscellaneous Issue,MAT-10011,Pending transaction stuck in interface with error: invalid account
+E0008,2026-12-09 11:44,2026-12-09 14:44,Cycle Count Adjustment,MAT-10075,Inventory period OCT-26 is closed
+E0060,2026-12-09 11:53,2026-12-09 17:53,Sales Order Pick,MAT-10119,Insufficient on-hand quantity for item MAT-10092 in subinventory STORES
+E0073,2026-12-09 14:40,2026-12-09 20:40,Label Print,MAT-10015,Barcode scan returned invalid format
+E0041,2026-12-09 14:48,2026-12-09 15:48,PO Receipt,MAT-10065,Serial number SN138744 already exists
+E0089,2026-12-09 15:05,2026-12-09 16:05,WIP Completion,MAT-10064,Completion quantity exceeds remaining job quantity
+E0040,2026-12-09 15:08,2026-12-09 15:23,PO Receipt,MAT-10031,Serial number SN311569 already exists
+E0069,2026-12-09 15:23,2026-12-09 16:23,PO Receipt,MAT-10068,Lot number L243538 not found for item MAT-10012
+E0062,2026-12-09 16:59,2026-12-09 17:59,PO Receipt,MAT-10035,Unit of measure conversion not defined between LB and KG for item MAT-10066
+E0065,2026-12-09 17:47,2026-12-09 19:47,Sales Order Pick,MAT-10031,Insufficient on-hand quantity for item MAT-10062 in subinventory STORES
+E0063,2026-12-10 06:51,2026-12-10 12:51,Miscellaneous Issue,MAT-10071,Pending transaction stuck in interface with error: invalid account
+E0072,2026-12-10 07:35,,Miscellaneous Issue,MAT-10017,Pending transaction stuck in interface with error: invalid account
+E0052,2026-12-10 07:47,2026-12-11 09:47,Sales Order Pick,MAT-10012,Insufficient on-hand quantity for item MAT-10009 in subinventory STORES
+E0007,2026-12-10 08:48,2026-12-10 11:48,PO Receipt,MAT-10063,Lot number L246909 not found for item MAT-10006
+E0012,2026-12-10 09:09,2026-12-10 09:39,WIP Completion,MAT-10030,Completion quantity exceeds remaining job quantity
+E0057,2026-12-10 10:24,2026-12-10 11:24,Ship Confirm,MAT-10120,Ship confirm failed: delivery 889526 not staged for all lines
+E0070,2026-12-10 10:54,2026-12-10 11:09,PO Receipt,MAT-10055,Material status QC-HOLD does not allow this transaction for lot L247754
+E0086,2026-12-10 10:58,2026-12-10 16:58,Label Print,MAT-10017,Barcode scan returned invalid format
+E0093,2026-12-10 11:02,2026-12-10 13:02,Sales Order Pick,MAT-10007,Insufficient on-hand quantity for item MAT-10077 in subinventory STORES
+E0011,2026-12-10 12:35,2026-12-10 14:35,PO Receipt,MAT-10105,Lot number L247053 not found for item MAT-10111
+E0061,2026-12-10 12:55,2026-12-10 13:25,Sales Order Pick,MAT-10055,Insufficient on-hand quantity for item MAT-10110 in subinventory STORES
+E0024,2026-12-10 13:25,2026-12-10 13:55,Sales Order Pick,MAT-10022,Insufficient on-hand quantity for item MAT-10004 in subinventory STORES
+E0017,2026-12-10 13:30,2026-12-11 09:30,PO Receipt,MAT-10019,Lot number L241674 not found for item MAT-10096
+E0043,2026-12-10 14:19,2026-12-10 15:19,PO Receipt,MAT-10044,Unit of measure conversion not defined between LB and KG for item MAT-10107
+E0035,2026-12-10 14:25,2026-12-10 17:25,Sales Order Pick,MAT-10046,Insufficient on-hand quantity for item MAT-10012 in subinventory STORES
+E0059,2026-12-10 16:28,2026-12-10 22:28,PO Receipt,MAT-10019,Lot number L246818 not found for item MAT-10045
+E0014,2026-12-10 16:51,2026-12-11 18:51,Miscellaneous Issue,MAT-10052,Pending transaction stuck in interface with error: invalid account
+E0016,2026-12-11 06:04,2026-12-11 07:04,PO Receipt,MAT-10020,Serial number SN228809 already exists
+E0077,2026-12-11 07:13,2026-12-12 03:13,Sales Order Pick,MAT-10040,Insufficient on-hand quantity for item MAT-10030 in subinventory STORES
+E0097,2026-12-11 08:40,2026-12-12 10:40,PO Receipt,MAT-10021,Unit of measure conversion not defined between LB and KG for item MAT-10090
+E0064,2026-12-11 08:41,2026-12-11 10:41,Ship Confirm,MAT-10117,Ship confirm failed: delivery 882797 not staged for all lines
+E0067,2026-12-11 09:15,2026-12-11 09:45,Ship Confirm,MAT-10072,Ship confirm failed: delivery 883917 not staged for all lines
+E0005,2026-12-11 09:31,2026-12-12 11:31,Subinventory Transfer,MAT-10041,Locator C-10-1 is disabled for transactions
+E0004,2026-12-11 10:35,2026-12-11 11:35,Subinventory Transfer,MAT-10074,Locator E-23-1 is disabled for transactions
+E0028,2026-12-11 12:52,2026-12-12 14:52,PO Receipt,MAT-10020,Unit of measure conversion not defined between LB and KG for item MAT-10066
+E0071,2026-12-11 13:28,2026-12-11 14:28,PO Receipt,MAT-10029,Serial number SN965489 already exists
+E0042,2026-12-11 14:12,2026-12-12 16:12,PO Receipt,MAT-10120,Lot number L247324 not found for item MAT-10014
+E0050,2026-12-11 14:36,2026-12-11 14:51,Ship Confirm,MAT-10075,Ship confirm failed: delivery 880510 not staged for all lines
+E0048,2026-12-11 14:54,2026-12-11 15:54,Sales Order Pick,MAT-10092,Insufficient on-hand quantity for item MAT-10050 in subinventory STORES
+E0049,2026-12-11 16:09,2026-12-11 16:24,Sales Order Pick,MAT-10092,Insufficient on-hand quantity for item MAT-10081 in subinventory STORES
